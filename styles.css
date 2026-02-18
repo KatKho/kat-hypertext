@@ -16,7 +16,7 @@ body {
 
 .title {
   font-size: 16rem;
-  letter-spacing: 2rem;
+  /* letter-spacing: 2rem; */
   font-weight: bold;
 }
 
@@ -81,3 +81,4 @@ body {
   line-height: 1.8;
   opacity: 0.85;
 }
+
