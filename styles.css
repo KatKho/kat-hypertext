@@ -82,3 +82,11 @@ body {
   opacity: 0.85;
 }
 
+.subtitle a {
+  color: #7c5cff;
+}
+
+.subtitle a:hover {
+  color: #ff4d6d;
+}
+
